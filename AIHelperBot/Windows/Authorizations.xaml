@@ -1,0 +1,60 @@
+﻿<Window x:Class="AIHelperBot.Windows.Authorizations"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AIHelperBot.Windows"
+        mc:Ignorable="d"
+        Title="Authorizations" WindowStartupLocation="CenterScreen" AllowsTransparency="True" WindowStyle="None" Background="Transparent" Height="650" Width="1200">
+    <!--Background-->
+    <Border CornerRadius="25">
+        <Border.Background>
+            <ImageBrush ImageSource="/5703f4a5dcb796113f824108c870c9d4.jpg" >
+            </ImageBrush>
+        </Border.Background>
+        <Border CornerRadius="25">
+            <Border.Background>
+                <SolidColorBrush Color="#12E1E1E1"/>
+            </Border.Background> 
+           
+            <Grid Background="Transparent">
+                <!--MainBack-->
+                <Border Width="350" Height="540" Opacity="1" CornerRadius="24" Style="{StaticResource FrostedGlassBorder}">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                            <RowDefinition/>
+                        </Grid.RowDefinitions>
+
+                        <!--Main Icon-->
+                        <Image Source="/aiease_1760464218400.png"/>
+                        <Label Content="AI Helper Bot" HorizontalAlignment="Center" VerticalAlignment="Bottom" FontFamily="Segoe UI Semibold"  FontSize="24" FontWeight="Bold"/>
+
+                        <!--Login Block-->
+                        <StackPanel Grid.Row="1" VerticalAlignment="Center" Background="Transparent" Opacity="1" Margin="5">
+                            <GroupBox BorderThickness="0.3" Header="Log in" Foreground="White" FontSize="18" FontWeight="Bold" Margin="0 10">
+                                <TextBox x:Name="TxtLoginBox" Margin="5"/>
+                            </GroupBox>
+                            <GroupBox BorderThickness="0.3" Header="Password" Foreground="White" FontSize="18" FontWeight="Bold" Margin="0 10">
+                                <Grid Background="Transparent" Margin="5">
+                                    <PasswordBox x:Name="TxtPasswordBox"/>
+                                    <Button x:Name="BtnOpenPB" Click="BtnOpenPB_Click" HorizontalAlignment="Right" Height="26" Width="26"/>
+                                </Grid>
+                            </GroupBox>
+                        </StackPanel>
+
+                        <!--Futter Block-->
+                        <StackPanel Grid.Row="2" HorizontalAlignment="Center" Orientation="Horizontal" VerticalAlignment="Top" Margin="20">
+                            <Button x:Name="BtnCloseWindow" Width="100" Height="40" Content="Закрыть" Margin="10" Click="BtnCloseWindow_Click"/>
+                            <Button x:Name="BtnOpenLoginWindow" Width="100" Height="40" Content="Войти" Margin="10" Click="BtnOpenLoginWindow_Click"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Grid.Row="2">
+                            <Button x:Name="BtnRegForm" Width="140" Height="40" Background="Transparent" BorderBrush="Transparent" Content="Зарегестрироваться" HorizontalAlignment="Center" VerticalAlignment="Center" Click="BtnRegForm_Click"/>
+                        </StackPanel>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Border>
+    </Border>
+</Window>
